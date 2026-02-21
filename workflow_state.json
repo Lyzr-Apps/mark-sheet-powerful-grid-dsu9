@@ -1,0 +1,15 @@
+{
+  "agents": [
+    {
+      "node_id": "marksheet_agent",
+      "agent_id": "699962de0fc64800c899bb84",
+      "name": "Marksheet Generator Agent",
+      "agent_type": "json",
+      "file_output": true,
+      "image_output_config": null,
+      "voice_config": null
+    }
+  ],
+  "rag_ids": [],
+  "schedule_ids": []
+}

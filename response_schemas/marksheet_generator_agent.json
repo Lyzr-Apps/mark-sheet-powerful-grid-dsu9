@@ -1,0 +1,105 @@
+{
+  "agent_name": "Marksheet Generator Agent",
+  "agent_id": "699962de0fc64800c899bb84",
+  "description": "Receives student details, subject-wise marks, attendance records, teacher remarks, rankings, co-curricular activities, and behavioral assessments. Compiles all data into a structured, formatted marksheet report with calculated totals, percentages, grade assignments, and overall performance summary.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "student_name": "string",
+    "roll_number": "string",
+    "class_name": "string",
+    "section": "string",
+    "academic_year": "string",
+    "subjects": [
+      {
+        "name": "string",
+        "max_marks": "number",
+        "marks_obtained": "number",
+        "grade": "string"
+      }
+    ],
+    "total_marks_obtained": "number",
+    "total_max_marks": "number",
+    "percentage": "number",
+    "overall_grade": "string",
+    "result": "string",
+    "attendance": {
+      "total_working_days": "number",
+      "days_present": "number",
+      "attendance_percentage": "number"
+    },
+    "class_rank": "string",
+    "section_rank": "string",
+    "co_curricular_activities": [
+      {
+        "activity_name": "string",
+        "achievement_level": "string"
+      }
+    ],
+    "behavioral_assessment": {
+      "discipline": "number",
+      "punctuality": "number",
+      "participation": "number",
+      "teamwork": "number"
+    },
+    "teacher_remarks": "string",
+    "overall_assessment": "string"
+  },
+  "example_response": {
+    "student_name": "Rahul Sharma",
+    "roll_number": "2025-X-A-012",
+    "class_name": "X",
+    "section": "A",
+    "academic_year": "2025-2026",
+    "subjects": [
+      {
+        "name": "Mathematics",
+        "max_marks": 100,
+        "marks_obtained": 85,
+        "grade": "A"
+      },
+      {
+        "name": "Science",
+        "max_marks": 100,
+        "marks_obtained": 78,
+        "grade": "B+"
+      }
+    ],
+    "total_marks_obtained": 163,
+    "total_max_marks": 200,
+    "percentage": 81.5,
+    "overall_grade": "A",
+    "result": "Pass",
+    "attendance": {
+      "total_working_days": 220,
+      "days_present": 205,
+      "attendance_percentage": 93.18
+    },
+    "class_rank": "5",
+    "section_rank": "3",
+    "co_curricular_activities": [
+      {
+        "activity_name": "Debate Competition",
+        "achievement_level": "Gold"
+      }
+    ],
+    "behavioral_assessment": {
+      "discipline": 9,
+      "punctuality": 8,
+      "participation": 9,
+      "teamwork": 8
+    },
+    "teacher_remarks": "Excellent student with consistent performance.",
+    "overall_assessment": "Rahul has demonstrated strong academic performance with an overall grade of A. His attendance is exemplary and behavioral ratings reflect a well-rounded student."
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  },
+  "schema_file": "response_schemas/marksheet_generator_agent.json"
+}
